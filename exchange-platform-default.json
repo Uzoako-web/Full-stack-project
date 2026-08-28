@@ -1,0 +1,24 @@
+{
+  "date": "2026-08-28T09:46:09.349Z",
+  "version": "1.2.32",
+  "module": "exchange-platform",
+  "fields": {
+    "goalRuntimeMin": 12,
+    "goalRuntimeHours": 16,
+    "goalActionInteraction": 100000000000000000,
+    "goalType": "enable",
+    "engagementPlatforms": [
+      "spotify-plays",
+      "twitch-views",
+      "youtube-views",
+      "instagram-views",
+      "mixcloud-plays",
+      "soundcloud-plays",
+      "google-searches"
+    ],
+    "contentParameters": "",
+    "contentUrl": "https://open.spotify.com/track/7DDziex0BcY2RI7yHb1lDG?si=69d926702f164e36",
+    "contentPlatform": "spotify-plays",
+    "account": "manual"
+  }
+}
